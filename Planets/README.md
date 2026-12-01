@@ -16,6 +16,14 @@
 - [Neptune](Ice-Giants/Neptune.md)
 - [Uranus](Ice-Giants/Uranus.md)
 
+### Dwarf planets
+- [Ceres](Dwarf-Planets/Ceres.md)
+- [Pluto](Dwarf-Planets/Pluto.md)
+
+### Exoplanets
+- [Proxima Centauri b](Exoplanets/Proxima-Centauri-b.md)
+- [TRAPPIST-1e](Exoplanets/TRAPPIST-1e.md)
+
 ## Other astronomical topics
 
 ### Supernovas
